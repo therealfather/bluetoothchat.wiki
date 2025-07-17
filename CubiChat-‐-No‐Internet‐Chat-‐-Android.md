@@ -1,5 +1,3 @@
-Absolutely! Below is a **complete and fully structured English wiki page** for **CubiChat**, including **all key sections**: About, Features, How It Works, Requirements, Limitations, Installation, FAQ, Troubleshooting, Changelog, and Contribution Guide.
-
 ---
 
 # 📘 CubiChat Wiki
@@ -165,5 +163,3 @@ We plan to make CubiChat open-source. If you're a developer and want to contribu
 * We'll publish a development roadmap and contribution guidelines
 
 ---
-
-Let me know if you’d like this turned into a `.md` file or copied into a specific platform like GitHub Wiki or Notion!
